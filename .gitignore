@@ -1,0 +1,17 @@
+# When sharing your code with others, there are often files or parts of your project,you do not want to share
+
+
+# Files and folders listed here will be ignored by git
+
+# Don't push to github.com
+# Adding Folders
+future/
+Images/
+
+# Adding Files
+.env
+Updates.html
+
+# Adding Extensions
+*.txt
+*.js
